@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Meteor Tap</string>
+    <string name="title_meteor_tap">Meteor Tap</string>
+    <string name="tagline">Defend the city! Tap the meteors before they land.</string>
+
+    <!-- Start screen -->
+    <string name="hint_name">Your name</string>
+    <string name="label_difficulty">Difficulty</string>
+    <string name="btn_start">Start Game</string>
+    <string name="btn_take_photo">Take Avatar Photo</string>
+    <string name="avatar_desc">Player avatar</string>
+    <string name="how_to_play_title">How to play</string>
+    <string name="how_to_play">• Tap falling meteors to destroy them (+10 points).\n• Golden meteors are worth +50.\n• Every 5 hits in a row adds a combo bonus.\n• If meteors hit the city 3 times, the game is over.</string>
+    <string name="default_player">Player</string>
+    <string name="camera_unavailable">No camera app was found on this device.</string>
+    <string name="photo_saved">Avatar updated!</string>
+
+    <!-- App bar -->
+    <string name="menu_leaderboard">Leaderboard</string>
+    <string name="menu_pause">Pause</string>
+    <string name="menu_resume">Resume</string>
+    <string name="menu_quit">Quit</string>
+    <string name="menu_share">Share</string>
+    <string name="menu_clear">Clear Scores</string>
+
+    <!-- Game screen -->
+    <string name="game_title_format">%1$s · %2$s</string>
+    <string name="score_format">Score: %1$d</string>
+    <string name="lives_format">Lives: %1$d</string>
+    <string name="best_format">Best: %1$d</string>
+    <string name="paused">Paused</string>
+    <string name="tap_to_resume">Tap anywhere to resume</string>
+    <string name="quit_title">Quit this game?</string>
+    <string name="quit_message">Your current score will be lost.</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="cheat_on">Cheat code accepted: 9 lives!</string>
+    <string name="moon_magic">Moon magic! Meteors slow down.</string>
+    <string name="moon_magic_short">Slow motion!</string>
+    <string name="game_view_desc">Game area. Meteors fall toward a city at night. Tap them before they land.</string>
+
+    <!-- Results screen -->
+    <string name="game_over">Game Over!</string>
+    <string name="result_player_format">Nice try, %1$s!</string>
+    <string name="result_stats_format">Meteors destroyed: %1$d\nBest combo: %2$d\nTime survived: %3$d s\nDifficulty: %4$s</string>
+    <string name="new_high_score">New high score!</string>
+    <string name="cheated_note">Cheat mode was on, so this score is marked with ★ and does not count as a high score.</string>
+    <string name="btn_play_again">Play Again</string>
+    <string name="btn_main_menu">Main Menu</string>
+    <string name="btn_leaderboard">Leaderboard</string>
+    <string name="share_text_format">I scored %1$d points in Meteor Tap on %2$s! Can you beat me?</string>
+    <string name="share_chooser">Share your score</string>
+
+    <!-- Leaderboard -->
+    <string name="leaderboard_title">Leaderboard</string>
+    <string name="filter_label">Show</string>
+    <string name="no_scores">No scores yet. Go play!</string>
+    <string name="clear_title">Clear all scores?</string>
+    <string name="clear_message">This cannot be undone.</string>
+    <string name="clear">Clear</string>
+    <string name="scores_cleared">Scores cleared</string>
+    <string name="rank_format">#%1$d</string>
+</resources>

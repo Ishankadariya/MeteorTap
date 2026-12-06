@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="space_bg">#FF0E0B26</color>
+    <color name="hud_bg">#FF1B1442</color>
+    <color name="purple_primary">#FF6C4BD8</color>
+    <color name="purple_dark">#FF1B1442</color>
+    <color name="meteor_orange">#FFFF7A3D</color>
+    <color name="gold">#FFFFD54F</color>
+    <color name="life_red">#FFFF6B6B</color>
+    <color name="text_secondary">#FFC9C3E6</color>
+    <color name="row_bg">#FF221A4D</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="ic_launcher_background">#FF1B1442</color>
+</resources>

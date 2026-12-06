@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Meteor Tap</string>
+    <string name="title_meteor_tap">Meteor Tap</string>
+    <string name="tagline">¡Defiende la ciudad! Toca los meteoros antes de que caigan.</string>
+
+    <string name="hint_name">Tu nombre</string>
+    <string name="label_difficulty">Dificultad</string>
+    <string name="btn_start">Empezar</string>
+    <string name="btn_take_photo">Tomar foto de avatar</string>
+    <string name="avatar_desc">Avatar del jugador</string>
+    <string name="how_to_play_title">Cómo jugar</string>
+    <string name="how_to_play">• Toca los meteoros que caen para destruirlos (+10 puntos).\n• Los meteoros dorados valen +50.\n• Cada 5 aciertos seguidos suma un bono de combo.\n• Si los meteoros golpean la ciudad 3 veces, se acaba el juego.</string>
+    <string name="default_player">Jugador</string>
+    <string name="camera_unavailable">No se encontró una aplicación de cámara en este dispositivo.</string>
+    <string name="photo_saved">¡Avatar actualizado!</string>
+
+    <string name="menu_leaderboard">Clasificación</string>
+    <string name="menu_pause">Pausa</string>
+    <string name="menu_resume">Seguir</string>
+    <string name="menu_quit">Salir</string>
+    <string name="menu_share">Compartir</string>
+    <string name="menu_clear">Borrar puntajes</string>
+
+    <string name="game_title_format">%1$s · %2$s</string>
+    <string name="score_format">Puntos: %1$d</string>
+    <string name="lives_format">Vidas: %1$d</string>
+    <string name="best_format">Récord: %1$d</string>
+    <string name="paused">En pausa</string>
+    <string name="tap_to_resume">Toca la pantalla para seguir</string>
+    <string name="quit_title">¿Salir de este juego?</string>
+    <string name="quit_message">Perderás tu puntaje actual.</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="cheat_on">Código secreto aceptado: ¡9 vidas!</string>
+    <string name="moon_magic">¡Magia lunar! Los meteoros van más lento.</string>
+    <string name="moon_magic_short">¡Cámara lenta!</string>
+    <string name="game_view_desc">Área de juego. Caen meteoros sobre una ciudad de noche. Tócalos antes de que caigan.</string>
+
+    <string name="game_over">¡Fin del juego!</string>
+    <string name="result_player_format">¡Buen intento, %1$s!</string>
+    <string name="result_stats_format">Meteoros destruidos: %1$d\nMejor combo: %2$d\nTiempo sobrevivido: %3$d s\nDificultad: %4$s</string>
+    <string name="new_high_score">¡Nuevo récord!</string>
+    <string name="cheated_note">El modo trampa estaba activo, así que este puntaje lleva ★ y no cuenta como récord.</string>
+    <string name="btn_play_again">Jugar otra vez</string>
+    <string name="btn_main_menu">Menú principal</string>
+    <string name="btn_leaderboard">Clasificación</string>
+    <string name="share_text_format">¡Hice %1$d puntos en Meteor Tap en modo %2$s! ¿Puedes superarme?</string>
+    <string name="share_chooser">Comparte tu puntaje</string>
+
+    <string name="leaderboard_title">Clasificación</string>
+    <string name="filter_label">Mostrar</string>
+    <string name="no_scores">Todavía no hay puntajes. ¡A jugar!</string>
+    <string name="clear_title">¿Borrar todos los puntajes?</string>
+    <string name="clear_message">Esto no se puede deshacer.</string>
+    <string name="clear">Borrar</string>
+    <string name="scores_cleared">Puntajes borrados</string>
+    <string name="rank_format">#%1$d</string>
+</resources>

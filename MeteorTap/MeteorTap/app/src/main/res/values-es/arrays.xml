@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="difficulties">
+        <item>Fácil</item>
+        <item>Normal</item>
+        <item>Difícil</item>
+    </string-array>
+    <string-array name="difficulty_descriptions">
+        <item>Meteoros lentos con mucho tiempo entre ellos. Ideal para aprender.</item>
+        <item>El reto estándar. Los meteoros aceleran mientras más resistas.</item>
+        <item>Meteoros rápidos que no paran de llegar. ¡Buena suerte!</item>
+    </string-array>
+    <string-array name="leaderboard_filters">
+        <item>Todas las dificultades</item>
+        <item>Fácil</item>
+        <item>Normal</item>
+        <item>Difícil</item>
+    </string-array>
+</resources>

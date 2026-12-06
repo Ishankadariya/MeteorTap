@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="difficulties">
+        <item>Easy</item>
+        <item>Normal</item>
+        <item>Hard</item>
+    </string-array>
+    <string-array name="difficulty_descriptions">
+        <item>Slow meteors with lots of time between them. Good for learning.</item>
+        <item>The standard challenge. Meteors speed up the longer you last.</item>
+        <item>Fast meteors that never stop coming. Good luck!</item>
+    </string-array>
+    <string-array name="leaderboard_filters">
+        <item>All difficulties</item>
+        <item>Easy</item>
+        <item>Normal</item>
+        <item>Hard</item>
+    </string-array>
+</resources>

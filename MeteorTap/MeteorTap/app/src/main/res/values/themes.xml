@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Material theme with an app bar (action bar) on every screen. -->
+    <style name="Theme.MeteorTap" parent="Theme.MaterialComponents">
+        <item name="colorPrimary">@color/purple_primary</item>
+        <item name="colorPrimaryVariant">@color/purple_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/meteor_orange</item>
+        <item name="colorSecondaryVariant">@color/meteor_orange</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:windowBackground">@color/space_bg</item>
+        <item name="android:statusBarColor">@color/purple_dark</item>
+    </style>
+</resources>
